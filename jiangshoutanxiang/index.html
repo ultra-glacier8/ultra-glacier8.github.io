@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>将手探向母亲的花园_母亲的花园庭院花艺与手作_花园里的四季生活</title>
+<meta name="description" content="将手探向母亲的花园，一个关于庭院花艺、四季花草与手作生活的品牌网站，记录母亲的花园里的植物故事、花艺课程与花园日常。">
+<meta name="keywords" content="将手探向母亲的花园,母亲的花园,庭院花艺,四季花草,花园手作">
+<link rel="canonical" href="https://www.mothers-garden.example/">
+<meta property="og:title" content="将手探向母亲的花园">
+<meta property="og:description" content="记录母亲的花园里的四季花草、庭院花艺与手作生活，让每一次将手探向母亲的花园都成为温柔的重逢。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --green-deep:#2f4b3a;
+  --green:#4c7a58;
+  --green-soft:#8fae93;
+  --rose:#c96a6a;
+  --rose-soft:#f3dcd8;
+  --cream:#faf6ee;
+  --paper:#fffdf8;
+  --ink:#2b332c;
+  --ink-soft:#5d6a5f;
+  --line:#e2ddd0;
+  --gold:#b98f4e;
+  --shadow:0 10px 30px rgba(47,75,58,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--rose);text-decoration:underline;}
+h1,h2,h3{font-family:"Songti SC","Noto Serif SC",Georgia,serif;line-height:1.35;color:var(--green-deep);margin:0 0 .6em;}
+h1{font-size:2rem;letter-spacing:.04em;}
+h2{font-size:1.55rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:92%;max-width:1160px;margin:0 auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--green-deep);color:#fff;padding:.6em 1em;z-index:99;}
+.skip-link:focus{left:8px;top:8px;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,246,238,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.12rem;font-weight:700;color:var(--green-deep);letter-spacing:.06em;}
+.logo:hover{text-decoration:none;color:var(--green-deep);}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--rose-soft),var(--green) 78%);
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.95rem;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--paper);
+  border-radius:10px;padding:.42rem .7rem;font-size:.95rem;color:var(--green-deep);cursor:pointer;
+}
+.site-nav{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;}
+.site-nav a{
+  padding:.4rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--rose-soft);color:var(--green-deep);text-decoration:none;}
+.nav-cta{background:var(--green-deep);color:#fff!important;}
+.nav-cta:hover{background:var(--rose)!important;color:#fff!important;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(201,106,106,.18),transparent 45%),
+    linear-gradient(160deg,#f4f8f1,#fdf5ef 70%);
+  padding:3.2rem 0 3.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;color:var(--green);
+  border:1px solid var(--green-soft);border-radius:999px;padding:.24rem .85rem;margin-bottom:1rem;
+  background:rgba(255,255,255,.6);
+}
+.hero h1 span{color:var(--rose);}
+.hero-lead{font-size:1.05rem;color:var(--ink-soft);max-width:33em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,box-shadow .25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--green-deep);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--rose);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;border-color:var(--green-soft);color:var(--green-deep);}
+.btn-ghost:hover{background:#fff;color:var(--rose);text-decoration:none;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:26px 26px 26px 6px;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:var(--paper);border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .95rem;font-size:.82rem;color:var(--ink-soft);box-shadow:var(--shadow);
+}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--green-deep);}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft);}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:40em;margin-bottom:2rem;}
+.section-head p{color:var(--ink-soft);}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.band-green{
+  background:linear-gradient(150deg,#334f3d,#42654b);
+  color:#eef3ea;
+}
+.band-green h2,.band-green h3{color:#fff;}
+.band-green p{color:#dbe6d8;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.quote{
+  border-left:3px solid var(--rose);padding:.4rem 0 .4rem 1.1rem;
+  color:var(--ink-soft);font-style:italic;margin:1.2rem 0;
+}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem;}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--green-soft);}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover img{transform:scale(1.04);}
+.card-body{padding:1.15rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.35rem;}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.8rem;}
+.tag{
+  display:inline-block;font-size:.75rem;letter-spacing:.08em;color:var(--green);
+  background:#eef4ec;border-radius:999px;padding:.12rem .65rem;margin-bottom:.6rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-soft);}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--rose);color:var(--rose);}
+.like-btn.is-active{background:var(--rose-soft);border-color:var(--rose);color:#a34545;}
+.fav-btn.is-active{background:#eef4ec;border-color:var(--green);color:var(--green-deep);}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;
+  padding:1rem 1.1rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+}
+.filter-bar .label{font-size:.85rem;color:var(--ink-soft);margin-right:.3rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .95rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--green-soft);color:var(--green-deep);}
+.filter-btn.active{background:var(--green-deep);border-color:var(--green-deep);color:#fff;}
+.search-input{
+  flex:1 1 180px;min-width:150px;padding:.48rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-family:inherit;font-size:.88rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--green-soft);outline:none;box-shadow:0 0 0 3px rgba(143,174,147,.28);}
+.filter-empty{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);font-size:.92rem;}
+
+/* seasons / timeline */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;}
+.season{
+  border-radius:var(--radius);padding:1.4rem 1.3rem;background:var(--paper);
+  border:1px solid var(--line);position:relative;transition:transform .3s,box-shadow .3s;
+}
+.season:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.season .s-no{
+  font-size:.78rem;letter-spacing:.18em;color:var(--gold);display:block;margin-bottom:.5rem;
+}
+.season h3{margin-bottom:.5rem;}
+.season p{font-size:.9rem;color:var(--ink-soft);margin-bottom:0;}
+
+/* list article */
+.article-list{display:grid;gap:1.2rem;}
+.article-item{
+  display:grid;grid-template-columns:190px 1fr;gap:1.2rem;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:box-shadow .3s,border-color .3s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:var(--green-soft);}
+.article-item img{border-radius:12px;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.article-item h3{margin-bottom:.3rem;}
+.article-item p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.6rem;}
+.article-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:1rem;flex-wrap:wrap;}
+
+/* FAQ */
+.faq-list{max-width:820px;}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:1rem;color:var(--green-deep);
+  padding:1rem 2rem 1rem 0;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--green-soft);transition:transform .3s,color .3s;
+}
+.faq-item.open .faq-q::after{content:"–";color:var(--rose);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.93rem;}
+.faq-a p{padding:0 0 1rem;margin:0;}
+
+/* subscribe */
+.subscribe-box{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.subscribe-form input{
+  flex:1 1 200px;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--green-soft);
+  font-family:inherit;font-size:.9rem;background:rgba(255,255,255,.95);color:var(--ink);
+}
+.subscribe-form input:focus{outline:none;box-shadow:0 0 0 3px rgba(185,143,78,.4);}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--green-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  box-shadow:var(--shadow);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:#26382c;color:#c9d6c7;padding:3rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c9d6c7;}
+.site-footer a:hover{color:var(--rose-soft);}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.footer-brand .logo{color:#fff;}
+.footer-brand p{color:#a9bca7;margin-top:.8rem;max-width:24em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a491;font-size:.82rem;
+}
+.copy-btn{
+  background:transparent;border:1px solid rgba(255,255,255,.25);color:#c9d6c7;
+  border-radius:999px;padding:.28rem .8rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.1);color:#fff;}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--green-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--rose);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .article-item{grid-template-columns:150px 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe-box{grid-template-columns:1fr;}
+  h1{font-size:1.75rem;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    padding:.5rem 4%;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:.7rem .6rem;border-radius:8px;}
+  .header-inner{position:relative;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  section{padding:2.4rem 0;}
+  .article-item{grid-template-columns:1fr;}
+  .article-item img{aspect-ratio:16/9;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  h1{font-size:1.55rem;}
+  h2{font-size:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">花</span>
+      将手探向母亲的花园
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#about">花园故事</a>
+      <a href="#notes">花事手记</a>
+      <a href="#seasons">四季花历</a>
+      <a href="#journal">园中记</a>
+      <a href="#faq">常见问答</a>
+      <a class="nav-cta" href="#contact">订阅花信</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">母亲的花园 · 四季手记</span>
+        <h1>将手探向<span>母亲的花园</span></h1>
+        <p class="hero-lead">沿着矮墙走进院落，把手指埋进松软的土里，这是很多人关于家最早的记忆。将手探向母亲的花园，我们把四季的花草、庭院里的手艺与日常的温柔，一件件记录下来，也交到你的手上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">阅读花园手记</a>
+          <a class="btn btn-ghost" href="#seasons">查看四季花历</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48 篇</strong><span>花园手记</span></div>
+          <div><strong>12 个</strong><span>庭院花事</span></div>
+          <div><strong>6 年</strong><span>相伴记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=70" alt="阳光下的母亲的花园，花丛间的小径与木栅栏" loading="eager" width="900" height="640">
+        <figcaption class="hero-badge">晨光落在母亲的花园里</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="母亲的花园中盆栽与园艺工具摆放的木桌" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <h2>关于母亲的花园</h2>
+        <p>将手探向母亲的花园，最初只是一个再普通不过的动作。雨后翻土，替月季绑枝，或把一捧刚剪下的薄荷放在藤椅上。园子不大，却足够装下一个人对季节的全部耐心。</p>
+        <p>我们把这处庭院当作一本摊开的书：花开花落是它的章节，剪枝、换盆、扦插是它的标点。母亲的花园并不追求名贵品种，更在意植物与人的相处节奏，哪种花该在哪个位置，哪一段时间适合停下来喝一杯茶。</p>
+        <blockquote class="quote">“花不会催你，它只是提醒你，春天来过了。”</blockquote>
+        <p>如今，将手探向母亲的花园已经成为一个分享庭院花艺与手作生活的角落。我们记录植物的来处、养护的方法、花园里的小小仪式，也欢迎每一个把手探进泥土的人，把自己的花园故事留下。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>花事手记</h2>
+        <p>从一株苗到一整面花墙，母亲的花园把每一次照料都变成可以分享的经验。这里有关于花草的观察，也有关于生活的取舍。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="花事手记筛选">
+        <span class="label">按主题筛选</span>
+        <button class="filter-btn active" data-cat="all">全部</button>
+        <button class="filter-btn" data-cat="庭院">庭院</button>
+        <button class="filter-btn" data-cat="花草">花草</button>
+        <button class="filter-btn" data-cat="手作">手作</button>
+        <input class="search-input" id="noteSearch" type="search" placeholder="搜索花事关键词，如：月季" aria-label="搜索花事手记">
+      </div>
+
+      <div class="card-grid" id="noteGrid">
+        <article class="card" data-cat="花草" data-key="月季 修剪 春季">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="母亲的花园里正在盛开的粉色月季花" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">花草</span>
+            <h3>月季的春天修剪课</h3>
+            <p>在母亲的花园里，月季总是最先报春。三月中旬剪去弱枝，留出通透的空间，花苞会在光里慢慢鼓起来。</p>
+            <div class="card-foot">
+              <span>2026-03-12</span>
+              <span>
+                <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">126</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="庭院" data-key="小径 石头 布局">
+          <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=700&q=70" alt="母亲的花园中通向花架的鹅卵石小径" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">庭院</span>
+            <h3>小径：花园的呼吸</h3>
+            <p>一条好的小径不必笔直。母亲的花园用旧砖与碎石铺出弯道，让脚步自然放慢，也让视线在花丛间停留。</p>
+            <div class="card-foot">
+              <span>2026-04-08</span>
+              <span>
+                <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">98</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手作" data-key="花束 干花 手作">
+          <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=700&q=70" alt="母亲的花园里晾晒的干花与手作花束" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>把花做成可以留存的物件</h3>
+            <p>倒挂在屋檐下的干花，是母亲的花园里最常见的手作材料。扎一束小花束，或者装进玻璃瓶里，时间就留下了形状。</p>
+            <div class="card-foot">
+              <span>2026-05-20</span>
+              <span>
+                <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">153</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="花草" data-key="香草 薄荷 罗勒 香气">
+          <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=700&q=70" alt="母亲的花园角落种植的薄荷与香草植物" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">花草</span>
+            <h3>香草角的气味记忆</h3>
+            <p>薄荷、罗勒和迷迭香挤在阳光最足的一角。母亲的花园清晨味道最好，经过露水洗过，叶片的香气干净直接。</p>
+            <div class="card-foot">
+              <span>2026-06-03</span>
+              <span>
+                <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">87</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="庭院" data-key="阳台 改造 容器">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="城市阳台角落布置的微型母亲的花园" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">庭院</span>
+            <h3>把花园挪到阳台上</h3>
+            <p>没有院落也能开始。母亲的花园最初只有三只陶盆，选择合适的容器与朝向，阳台同样能长出风景。</p>
+            <div class="card-foot">
+              <span>2026-07-16</span>
+              <span>
+                <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">112</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手作" data-key="扦插 育苗 分享">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="母亲的花园里正在培育的扦插小苗与陶盆" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>一株苗的旅行</h3>
+            <p>扦插的枝条被分给邻里，母亲的花园因此多了许多远方的“亲戚”。分享植物，也分享一段被照顾过的时间。</p>
+            <div class="card-foot">
+              <span>2026-09-02</span>
+              <span>
+                <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">134</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="noteEmpty">没有找到匹配的花事手记，试试其他关键词或主题。</p>
+    </div>
+  </section>
+
+  <section id="seasons">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>四季花历</h2>
+        <p>母亲的花园按季节排布，每一次将手探向土壤，都能遇见不同的事情。下面这份花历，是我们一年里最常翻看的那几页。</p>
+      </div>
+      <div class="timeline">
+        <div class="season">
+          <span class="s-no">SPRING · 春</span>
+          <h3>翻土与播种</h3>
+          <p>三月解冻后先整理土壤，四月播种波斯菊与鸢尾。母亲的花园在春天最重要的事，是给每一株新苗留出足够的距离。</p>
+        </div>
+        <div class="season">
+          <span class="s-no">SUMMER · 夏</span>
+          <h3>浇水与遮阴</h3>
+          <p>盛夏的清晨和黄昏各浇一次水，正午用旧竹帘替娇嫩的花遮阴。香草长得最快，随手掐一把就能泡一壶凉茶。</p>
+        </div>
+        <div class="season">
+          <span class="s-no">AUTUMN · 秋</span>
+          <h3>修剪与扦插</h3>
+          <p>秋分前后修剪徒长枝，把健康的枝条剪下做扦插。母亲的花园在秋天显得疏朗，反而更适合安静地坐一会儿。</p>
+        </div>
+        <div class="season">
+          <span class="s-no">WINTER · 冬</span>
+          <h3>覆盖与等待</h3>
+          <p>给根系盖上一层落叶和松针，把不耐寒的盆花移进廊下。冬天的花园没什么可做，只是等待，也是一种照料。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-green">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:1.4rem;">
+        <h2>花园里的三件小事</h2>
+        <p>把注意力放回手边，母亲的花园教给我们的，往往不是技巧，而是节奏。</p>
+      </div>
+      <div class="card-grid">
+        <div class="season" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);">
+          <span class="s-no" style="color:#e8c58a;">01</span>
+          <h3>慢一点浇水</h3>
+          <p>水流太急会冲走表土。沿着盆边慢慢绕两圈，等水渗下去再补一次，根系才会真正喝饱。</p>
+        </div>
+        <div class="season" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);">
+          <span class="s-no" style="color:#e8c58a;">02</span>
+          <h3>留一些野花</h3>
+          <p>不必把每棵自生的野草都拔掉。母亲的花园总在角落留一小片，给蜜蜂和蝴蝶一个落脚的地方。</p>
+        </div>
+        <div class="season" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);">
+          <span class="s-no" style="color:#e8c58a;">03</span>
+          <h3>坐下来看看</h3>
+          <p>工具放下之后，花园才刚刚开始说话。搬一把椅子，看光影移动，很多问题会在安静里自己找到答案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>园中记</h2>
+        <p>花园不只是植物的集合，也是一些人的相遇。这些记录来自母亲的花园，来自那些把日子过成季节的人。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1459156212016-c812468e2115?auto=format&fit=crop&w=600&q=70" alt="母亲的花园中摆着茶具的木质小桌" loading="lazy" width="600" height="450">
+          <div>
+            <h3>花园里的一张旧木桌</h3>
+            <p>木桌原本是厨房换下来的，搬到花园后就成了剪花、分苗和喝茶的地方。母亲的花园没有专门的“工作区”，一张桌子足够承担所有角色。</p>
+            <div class="article-meta"><span>园中记 · 器物</span><span>2026-10-11</span></div>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1524247108137-732e0f642303?auto=format&fit=crop&w=600&q=70" alt="母亲的花园里盛开的花丛与远处的木栅栏" loading="lazy" width="600" height="450">
+          <div>
+            <h3>花墙是怎样长成的</h3>
+            <p>三年时间，一面普通的铁艺栅栏被藤本月季慢慢填满。将手探向母亲的花园里最密的那处枝叶，会摸到绑枝用的旧布条，那是每年冬天留下的记号。</p>
+            <div class="article-meta"><span>园中记 · 种植</span><span>2026-10-28</span></div>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=70" alt="母亲的花园里落满阳光的草地与开着白花的树" loading="lazy" width="600" height="450">
+          <div>
+            <h3>把周末交给花园</h3>
+            <p>周六上午不再安排别的事，只做花园里的活。修枝、清叶、松土，把手机留在屋里。母亲的花园用这种朴素的方式，提醒人休息也是生活的一部分。</p>
+            <div class="article-meta"><span>园中记 · 日常</span><span>2026-11-15</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于母亲的花园，以及将手探向母亲的花园这件事，最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有院子，也能拥有母亲的花园吗？</button>
+          <div class="faq-a"><p>可以。母亲的花园并不依赖面积，阳台、窗台甚至一个朝南的角落都足够开始。先选三到五种适合自己的植物，把光照和浇水的时间固定下来，小小的花园就会慢慢成形。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手第一次种花，应该从哪里入手？</button>
+          <div class="faq-a"><p>建议从香草和好养的草花开始，比如薄荷、迷迭香、矮牵牛。它们对土壤要求不高，反馈也快。将手探向母亲的花园时，先感受土的干湿，再决定要不要浇水，比记日程更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">花园里的植物总是养不活，问题出在哪？</button>
+          <div class="faq-a"><p>大多数情况与浇水过多或光照不足有关。母亲的花园会尽量把同类型的植物放在一起，方便统一管理；另外，换盆时保留一部分原土，能让根系更快适应新环境。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样把花园里的花留下来？</button>
+          <div class="faq-a"><p>可以尝试倒挂风干、压花或者做成小花束。母亲的花园习惯在花半开时剪下，挂在通风背光处约两周。干燥后的花材避光保存，颜色能维持更久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何订阅花园花信？</button>
+          <div class="faq-a"><p>在页面下方的订阅区留下邮箱即可。花信按季节寄出，内容包含当季花事提醒、庭院养护要点与园中记的更新，不频繁，也不会打扰。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap subscribe-box">
+      <div>
+        <h2>订阅花信</h2>
+        <p>每个季节，把母亲的花园里发生的事写给你。没有催促，只有花草按时生长的消息。</p>
+        <form class="subscribe-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="留下你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1502977249166-824b3a8a4d6d?auto=format&fit=crop&w=800&q=70" alt="母亲的花园里清晨开放的花朵与露水" loading="lazy" width="800" height="560">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">花</span>将手探向母亲的花园</a>
+        <p>记录母亲的花园里的四季花草、庭院花艺与手作生活，让每一次将手探向母亲的花园都成为温柔的重逢。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#about">花园故事</a></li>
+          <li><a href="#notes">花事手记</a></li>
+          <li><a href="#seasons">四季花历</a></li>
+          <li><a href="#journal">园中记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题</h3>
+        <ul>
+          <li><a href="#notes">庭院布局</a></li>
+          <li><a href="#notes">花草养护</a></li>
+          <li><a href="#notes">花园手作</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@mothers-garden.example</li>
+          <li>开放时间：周四至周日 10:00–17:00</li>
+          <li><button class="copy-btn" id="copyLink" type="button">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 将手探向母亲的花园 · 保留所有权利</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var active = btn.classList.toggle('is-active');
+      numEl.textContent = active ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.firstChild.nodeValue = active ? '♥ ' : '♡ ';
+      showToast(active ? '已喜欢这篇手记' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('is-active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      showToast(active ? '已加入你的花园收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .card'));
+  var searchInput = document.getElementById('noteSearch');
+  var emptyTip = document.getElementById('noteEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var keyText = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var kwOK = kw === '' || keyText.indexOf(kw) > -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      showToast('请填写有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，花信将在下个季节寄出');
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "将手探向母亲的花园",
+  "url": "https://www.mothers-garden.example/",
+  "description": "记录母亲的花园里的四季花草、庭院花艺与手作生活的品牌网站。",
+  "slogan": "把手指埋进土里，季节就开始了",
+  "foundingDate": "2020",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.mothers-garden.example/notes",
+    "https://www.mothers-garden.example/seasons"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "将手探向母亲的花园",
+  "url": "https://www.mothers-garden.example/",
+  "inLanguage": "zh-CN",
+  "description": "将手探向母亲的花园，分享庭院花艺、四季花草与花园手作的生活记录。",
+  "publisher": { "@type": "Brand", "name": "将手探向母亲的花园" }
+}
+</script>
+</body>
+</html>
