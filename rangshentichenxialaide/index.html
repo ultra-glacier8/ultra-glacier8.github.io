@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全身按摩_全身按摩手法与功效_全身按摩门店推荐</title>
+<meta name="description" content="全身按摩品牌官网，介绍全身按摩手法、经络放松功效、价格套餐与预约方式，提供全身按摩门店推荐与养生建议，帮助都市人舒缓疲劳、改善睡眠。">
+<meta name="keywords" content="全身按摩,全身按摩手法,全身按摩功效,全身按摩门店,全身按摩价格">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#d9ebe8;
+  --accent:#c9774a;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5f5d;
+  --line:#dfe8e6;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,79,76,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem)}
+h2{font-size:clamp(1.35rem,.95rem + 1.5vw,2rem)}
+h3{font-size:clamp(1.05rem,.9rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding-left:1.2em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.6rem,2rem + 3vw,5rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:700;
+}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(244,248,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.2rem;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;letter-spacing:.02em}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-links{display:flex;gap:1.2rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus-visible{border-bottom-color:var(--accent);color:var(--brand-dark);outline:none}
+.nav-cta{background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:999px;font-size:.9rem;font-weight:700}
+.nav-cta:hover{background:var(--brand-dark);color:#fff}
+/* hero */
+.hero{padding:clamp(2.2rem,1.5rem + 3vw,4.5rem) 0 clamp(2rem,1.5rem + 2vw,3.5rem)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,1rem + 3vw,3rem);align-items:center}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;
+  font-size:.82rem;font-weight:700;color:var(--brand-dark);box-shadow:var(--shadow);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.12em;display:block;margin-bottom:.5rem}
+/* massage list with filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;
+  font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;margin-left:auto;min-width:220px;
+}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;background:transparent;flex:1;min-width:0;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.82rem;font-weight:700;cursor:pointer}
+.filter-empty{display:none;color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+.service-card{display:flex;flex-direction:column;gap:.6rem}
+.service-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.price{color:var(--accent);font-weight:800}
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:var(--card);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);position:relative;padding-top:2.4rem}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:1rem;left:1.3rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+/* split image + text */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,1rem + 3vw,3rem);align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px;margin-inline:auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;color:var(--brand-dark);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;margin:0}
+/* review / engagement */
+.engagement{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.icon-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.faved{background:#fdf0e8;border-color:var(--accent);color:#a85a30}
+/* newsletter / booking */
+.booking{
+  background:linear-gradient(135deg,var(--brand-dark),#2f6f6b 60%,#3f8a83);
+  color:#eaf5f3;border-radius:24px;padding:clamp(1.6rem,1.2rem + 2vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.booking h2{color:#fff}
+.booking p{color:#cfe6e3}
+.booking-form{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.2rem}
+.booking-form label{display:block;font-size:.82rem;margin-bottom:.25rem;color:#d9eeeb;font-weight:600}
+.booking-form input,.booking-form select{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.94);color:var(--ink);font:inherit;font-size:.9rem;margin-bottom:.8rem;
+}
+.booking-form button{width:100%;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:.7rem;font-weight:800;font-size:.95rem;cursor:pointer;transition:.2s}
+.booking-form button:hover{background:#b0683d}
+.form-msg{font-size:.82rem;margin-top:.5rem;min-height:1.2em;color:#ffdfcd}
+/* footer */
+.site-footer{background:#12302e;color:#b9cfcc;padding:2.4rem 0 1.4rem;margin-top:2.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b9cfcc}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:#12302e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  z-index:100;transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{position:fixed;inset:0;background:rgba(18,48,46,.55);display:none;place-items:center;z-index:90;padding:1rem}
+.modal-backdrop.open{display:grid}
+.modal{background:var(--card);border-radius:20px;max-width:480px;width:100%;padding:1.6rem;box-shadow:var(--shadow);max-height:88vh;overflow:auto}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal .close{float:right;border:0;background:var(--brand-light);color:var(--brand-dark);width:34px;height:34px;border-radius:50%;cursor:pointer;font-weight:800}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);
+  color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:var(--shadow);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .booking{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);flex-direction:column;align-items:stretch;
+    gap:0;padding:.5rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:0}
+  .nav-links a{display:block;padding:.75rem .2rem;border:0}
+  .nav-cta{text-align:center;margin-top:.6rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split-media{order:-1}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="全身按摩品牌首页"><span class="dot" aria-hidden="true"></span>全身按摩</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">品牌理念</a></li>
+        <li><a href="#methods">按摩项目</a></li>
+        <li><a href="#benefits">功效解析</a></li>
+        <li><a href="#flow">服务流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#booking">在线预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">全身按摩 · 都市养生</span>
+        <h1 id="hero-title">让身体沉下来的<span>全身按摩</span>体验</h1>
+        <p class="hero-lead">全身按摩不是一次性的“解乏”，而是让肩颈、腰背、四肢与作息节奏重新对齐的日常养护。我们以中医经络理论为基础，结合现代运动康复手法，为不同体质、不同职业疲劳人群设计清晰的全身按摩方案，从入店问诊到离店护理建议，每一步都看得见、说得清。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#methods">查看按摩项目</a>
+          <a class="btn btn-ghost" href="#booking">预约到店时间</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6 大</b><span>全身按摩项目体系</span></div>
+          <div class="stat"><b>45–90</b><span>分钟灵活时长可选</span></div>
+          <div class="stat"><b>12 年</b><span>推拿与康复经验积累</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=80" alt="全身按摩师正在为顾客进行背部放松按摩" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">环境安静 · 一对一服务</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="intro-title">全身按摩，是把节奏还给身体</h2>
+        <p>现代人的疲劳很少只出现在一个位置。长时间伏案让肩颈紧绷，通勤久站让小腿发胀，睡姿与压力让腰背僵硬，这些距离较远的紧绷往往彼此牵连。全身按摩的价值，在于把身体作为整体来调理：先由放松表层肌肉开始，再逐步进入深层肌膜与关节周围，最后用舒缓手法收尾，让神经与呼吸一起慢下来。我们坚持“先问诊、后上手”，记录每一次手感反馈，让不同阶段的全身按摩侧重点有所不同，而不是套用同一套流程。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>整体评估</h3>
+          <p>入店先了解作息、久坐时长、运动习惯与已存在的酸胀位置，再确定全身按摩的力度与重点区域，避免盲目按压。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>手法分层</h3>
+          <p>由轻到重推进，推、拿、按、揉、滚交替使用，让紧绷的肌群先适应再深入，减少按摩后第二天的不适感。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>离店建议</h3>
+          <p>每次全身按摩结束后给出简单的拉伸与饮水提示，把一次服务延伸成可执行的日常习惯，效果更稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODS -->
+  <section class="section" id="methods" aria-labelledby="methods-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">按摩项目</span>
+        <h2 id="methods-title">按需求挑选适合的全身按摩</h2>
+        <p>不同项目对应不同疲劳类型与时长预算。可以先按标签筛选，也可以用关键词搜索，快速找到贴合当下状态的全身按摩项目。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部项目</button>
+        <button class="chip" data-filter="relax" aria-pressed="false">舒缓放松</button>
+        <button class="chip" data-filter="deep" aria-pressed="false">深层调理</button>
+        <button class="chip" data-filter="sport" aria-pressed="false">运动恢复</button>
+        <button class="chip" data-filter="sleep" aria-pressed="false">助眠安神</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索：肩颈、助眠、经络…" aria-label="搜索全身按摩项目">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card service-card" data-cat="relax" data-keywords="舒缓 放松 基础 全身按摩 初次体验">
+          <span class="num">舒缓放松</span>
+          <h3>经络舒缓全身按摩</h3>
+          <p>以轻中力度沿经络走向放松，适合初次尝试全身按摩、全身紧绷但怕痛的人群，节奏平稳，结束后身体轻快。</p>
+          <div class="service-meta"><span>60 分钟</span><span class="price">¥298 起</span></div>
+        </article>
+        <article class="card service-card" data-cat="deep" data-keywords="深层 调理 肩颈 腰背 僵硬">
+          <span class="num">深层调理</span>
+          <h3>深层肌膜调理按摩</h3>
+          <p>针对肩颈、腰背的深层紧张区域，结合按压与滚动手法，把久坐积累的僵硬逐层松开，适合长期伏案人群。</p>
+          <div class="service-meta"><span>75 分钟</span><span class="price">¥368 起</span></div>
+        </article>
+        <article class="card service-card" data-cat="sport" data-keywords="运动 恢复 腿部 拉伸 跑步">
+          <span class="num">运动恢复</span>
+          <h3>运动后恢复全身按摩</h3>
+          <p>围绕大腿前后侧、小腿、臀肌与背部展开，配合被动拉伸，帮助运动后紧绷的肌群回到柔韧状态。</p>
+          <div class="service-meta"><span>70 分钟</span><span class="price">¥348 起</span></div>
+        </article>
+        <article class="card service-card" data-cat="sleep" data-keywords="助眠 安神 头部 放松 睡眠">
+          <span class="num">助眠安神</span>
+          <h3>安神助眠全身按摩</h3>
+          <p>节奏更慢、力度更柔，重点放在头颈、背部与四肢末端的舒缓，帮助入睡困难或浅眠人群在睡前进入放松状态。</p>
+          <div class="service-meta"><span>80 分钟</span><span class="price">¥398 起</span></div>
+        </article>
+        <article class="card service-card" data-cat="deep" data-keywords="经络 热敷 排湿 腰腿">
+          <span class="num">温热调理</span>
+          <h3>温热经络全身按摩</h3>
+          <p>配合温热敷包打开体表，再进行经络推按，适合手脚偏凉、腰腿酸沉的人群在换季时选择。</p>
+          <div class="service-meta"><span>90 分钟</span><span class="price">¥428 起</span></div>
+        </article>
+        <article class="card service-card" data-cat="relax" data-keywords="午间 快速 上班族 颈肩 短时">
+          <span class="num">快速解压</span>
+          <h3>午间颈肩腰背按摩</h3>
+          <p>为上班族设计的短时方案，聚焦颈肩与腰背两大高发紧绷区，午休或下班后即可完成，不占用整段时间。</p>
+          <div class="service-meta"><span>45 分钟</span><span class="price">¥228 起</span></div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的全身按摩项目，试试“肩颈”“助眠”“经络”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section" id="benefits" aria-labelledby="benefits-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">功效解析</span>
+        <h2 id="benefits-title">全身按摩带来的变化，从体感开始</h2>
+        <p>一次规范的全身按摩，通常在过程中就能感受到呼吸变慢、指尖变暖；结束后肩背的压迫感减轻，走动时步子更松。长期坚持，很多人会发现落枕次数变少、久坐后的僵硬恢复得更快。需要说明的是，全身按摩属于日常养生与放松手段，不能替代医疗诊断；身体若存在急性损伤或明确疾病，请先咨询医生再安排调理。</p>
+        <ul class="checklist">
+          <li>放松长时间紧张的外层肌群，缓解肩颈与腰背的僵硬感。</li>
+          <li>改善局部循环，让手脚在秋冬季节更容易回暖。</li>
+          <li>通过缓慢呼吸与规律按压，帮助进入较深的放松状态。</li>
+          <li>配合拉伸与作息调整，让运动后的恢复更从容。</li>
+          <li>以固定频率养护身体，把疲劳感在积累前就疏解掉。</li>
+        </ul>
+        <div class="engagement" aria-label="互动操作">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 赞 <b id="likeCount">328</b></button>
+          <button class="icon-btn" id="favBtn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+          <button class="icon-btn" id="copyBtn" type="button"><span aria-hidden="true">🔗</span> 复制链接</button>
+          <button class="icon-btn" id="shareBtn" type="button"><span aria-hidden="true">↗</span> 分享指南</button>
+        </div>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80" alt="顾客在安静环境中接受全身按摩，身体逐渐放松" width="800" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="section" id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务流程</span>
+        <h2 id="flow-title">一次完整的全身按摩是怎么进行的</h2>
+        <p>从进门到离店，流程清晰透明。我们希望每位顾客都知道当前进行到哪一步、为什么这样按，让全身按摩成为一次可预期、可复述的体验。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <h3>问诊沟通</h3>
+          <p>了解作息、久坐时长、近期运动与酸胀位置，确认力度偏好与需要避开的部位。</p>
+        </li>
+        <li class="step">
+          <h3>热身放松</h3>
+          <p>先以舒缓手法让背部与四肢适应温度与力度，再进入重点区域。</p>
+        </li>
+        <li class="step">
+          <h3>重点调理</h3>
+          <p>针对肩颈、腰背或腿部进行分层按压与推拿，随时根据反馈调整强度。</p>
+        </li>
+        <li class="step">
+          <h3>收尾建议</h3>
+          <p>以轻柔手法收尾，给出拉伸、饮水与下次间隔时长的具体说明。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SPLIT NEWS / ADVICE -->
+  <section class="section" id="advice" aria-labelledby="advice-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">养生观察</span>
+        <h2 id="advice-title">关于全身按摩的三个常见误区</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>“越痛越有效”</h3>
+          <p>力度过大容易让肌肉产生防御性紧张，第二天反而更酸。合适的全身按摩应当有压感但可耐受，而不是强忍疼痛。</p>
+        </article>
+        <article class="card">
+          <h3>“一次就够本”</h3>
+          <p>疲劳来自持续的生活节奏，单次舒缓有价值，但规律的间隔安排更能维持状态。建议先按两周一次的节奏感受变化。</p>
+        </article>
+        <article class="card">
+          <h3>“哪里痛就只按哪里”</h3>
+          <p>局部紧绷常与相邻肌群和日常姿势有关。全身按摩从整体出发，先松开牵连部位，再处理最明显的痛点，往往更彻底。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">预约全身按摩前，你可能想知道的</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次做全身按摩，选多长时间比较合适？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>初次体验建议选择 60 分钟左右的舒缓项目，让身体先适应按压节奏。若肩颈或腰背僵紧明显，可在熟悉之后升级到 75 至 90 分钟的深层调理，不必一次上强度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">全身按摩后第二天有点酸，正常吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>深层按压后出现轻度酸胀属于常见反应，通常在一天内缓解。多喝温水、避免立刻进行高强度运动，可以帮助身体更快适应。若疼痛明显或持续加重，请及时联系服务人员或就医。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些情况不适合安排全身按摩？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>发烧、皮肤破损、急性扭伤肿胀、酒后以及妊娠早期等状态，都不建议进行全身按摩。进店问诊时请如实说明身体情况与既往病史，我们会据此调整或建议改期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多久做一次全身按摩比较合适？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>久坐与高压人群可以从两周一次开始，观察肩背与睡眠变化；运动人群可在训练量较大的阶段保持十天左右一次。具体频率仍以身体感受与服务人员的评估为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">全身按摩需要提前预约吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>建议提前一天预约，周末与晚间时段较为紧张。填写页面下方表单即可提交时间意向，我们会尽快回电确认技师与时段。</p></div>
+        </div>
+      </div>
+      <div class="engagement">
+        <button class="icon-btn" id="openAuthor" type="button"><span aria-hidden="true">👤</span> 查看按摩师团队</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section" id="booking" aria-labelledby="booking-title">
+    <div class="wrap">
+      <div class="booking">
+        <div>
+          <h2 id="booking-title">预约你的全身按摩时段</h2>
+          <p>填写偏好时间与项目类型，我们会回电确认。到店前请提前 10 至 15 分钟到达，稍作休息再开始全身按摩，体验会更平稳。</p>
+          <p style="margin:0;font-size:.88rem;">服务时间：每日 10:00 – 22:00 ｜ 一对一独立空间 ｜ 支持项目更换</p>
+        </div>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <label for="name">称呼</label>
+          <input type="text" id="name" name="name" placeholder="如：林女士" required>
+          <label for="service">按摩项目</label>
+          <select id="service" name="service">
+            <option>经络舒缓全身按摩</option>
+            <option>深层肌膜调理按摩</option>
+            <option>运动后恢复全身按摩</option>
+            <option>安神助眠全身按摩</option>
+            <option>温热经络全身按摩</option>
+            <option>午间颈肩腰背按摩</option>
+          </select>
+          <label for="time">期望时段</label>
+          <input type="text" id="time" name="time" placeholder="如：12月6日 19:30" required>
+          <button type="submit">提交预约意向</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>全身按摩</h3>
+        <p style="font-size:.9rem;margin:0;">专注都市人群的全身按摩与日常养生，以经络理论结合现代康复手法，为每一位顾客提供可感知、可持续的身体放松方案。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#methods">全身按摩项目</a></li>
+          <li><a href="#benefits">全身按摩功效</a></li>
+          <li><a href="#flow">服务流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#booking">在线预约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>预约电话：400-000-1288</li>
+          <li>营业时间：每日 10:00–22:00</li>
+          <li>门店地址：城市中心区云栖路 88 号</li>
+          <li>邮箱：hello@quanshenanmo.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全身按摩品牌官网 · 保留所有权利</span>
+      <span>全身按摩｜按摩手法｜经络放松｜门店预约</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" id="closeAuthor" aria-label="关闭">×</button>
+    <h3 id="authorTitle">按摩师团队</h3>
+    <p>团队由具备多年推拿经验的按摩师组成，熟悉经络走向与常见肌肉紧绷位置。服务前会结合顾客反馈设置力度，并记录重点区域，便于后续全身按摩持续跟进。</p>
+    <p>每位按摩师都经过统一的问诊流程培训，能够在按压过程中根据呼吸与体感及时调整节奏，确保放松与安全兼顾。</p>
+    <p style="font-size:.85rem;color:#7d9190;">提示：如有明确身体不适，请先咨询专业医疗人员。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    links.classList.toggle('open', !open);
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter & search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .service-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var empty = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(!(searchInput.value || '').trim()) showToast('已显示全部全身按摩项目');
+    else showToast('已按关键词筛选全身按摩项目');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var base = 328;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', String(liked));
+    likeCount.textContent = liked ? base + 1 : base;
+    showToast(liked ? '感谢你的赞，已记录' : '已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('faved', faved);
+    favBtn.setAttribute('aria-pressed', String(faved));
+    favBtn.innerHTML = faved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+    showToast(faved ? '已收藏这份全身按摩指南' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); } catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: '全身按摩指南', text: '分享一份实用的全身按摩放松指南', url: window.location.href })
+        .catch(function(){});
+    } else {
+      showToast('请复制页面链接分享给朋友');
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.contains('open');
+      item.classList.toggle('open', !open);
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  });
+
+  /* modal */
+  var modal = document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    modal.classList.add('open');
+  });
+  document.getElementById('closeAuthor').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* booking form */
+  var form = document.getElementById('bookingForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var time = document.getElementById('time').value.trim();
+    if(!name || !time){
+      formMsg.style.color = '#ffd4bd';
+      formMsg.textContent = '请填写称呼与期望时段后再提交。';
+      return;
+    }
+    formMsg.style.color = '#d8ffe9';
+    formMsg.textContent = '已收到你的预约意向，我们会尽快回电确认全身按摩时段。';
+    form.reset();
+    showToast('预约意向已提交');
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "全身按摩",
+  "description": "全身按摩品牌官网，提供经络舒缓、深层调理、运动恢复与助眠类全身按摩项目，支持在线预约。",
+  "telephone": "400-000-1288",
+  "openingHours": "Mo-Su 10:00-22:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "云栖路 88 号",
+    "addressLocality": "城市中心区",
+    "addressCountry": "CN"
+  },
+  "priceRange": "¥228-¥428",
+  "url": "https://quanshenanmo.example/",
+  "makesOffer": [
+    {"@type": "Offer", "name": "经络舒缓全身按摩", "price": "298", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "深层肌膜调理按摩", "price": "368", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "运动后恢复全身按摩", "price": "348", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "安神助眠全身按摩", "price": "398", "priceCurrency": "CNY"}
+  ]
+}
+</script>
+</body>
+</html>
